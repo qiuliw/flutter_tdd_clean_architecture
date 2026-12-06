@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 
 import '../../../../core/error/failures.dart';
-import '../../data/repositories/number_trivia_repository.dart';
+import '../repositories/number_trivia_repository.dart';
 import '../entities/number_trivia.dart';
 import 'usecase.dart';
 
