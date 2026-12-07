@@ -7,13 +7,15 @@
 import 'dart:async' as _i4;
 
 import 'package:flutter_tdd_clean_architecture/core/platform/network_info.dart'
-    as _i6;
+    as _i7;
 import 'package:flutter_tdd_clean_architecture/features/number_trivia/data/datasources/number_trivia_local_data_source.dart'
     as _i5;
 import 'package:flutter_tdd_clean_architecture/features/number_trivia/data/datasources/number_trivia_remote_data_source.dart'
     as _i3;
 import 'package:flutter_tdd_clean_architecture/features/number_trivia/data/models/number_trivia_model.dart'
     as _i2;
+import 'package:flutter_tdd_clean_architecture/features/number_trivia/domain/entities/number_trivia.dart'
+    as _i6;
 import 'package:mockito/mockito.dart' as _i1;
 
 // ignore_for_file: type=lint
@@ -94,7 +96,7 @@ class MockNumberTriviaLocalDataSource extends _i1.Mock
       ) as _i4.Future<_i2.NumberTriviaModel>);
 
   @override
-  _i4.Future<void> cacheNumberTrivia(_i2.NumberTriviaModel? triviaToCache) =>
+  _i4.Future<void> cacheNumberTrivia(_i6.NumberTrivia? triviaToCache) =>
       (super.noSuchMethod(
         Invocation.method(#cacheNumberTrivia, [triviaToCache]),
         returnValue: _i4.Future<void>.value(),
@@ -105,7 +107,7 @@ class MockNumberTriviaLocalDataSource extends _i1.Mock
 /// A class which mocks [NetworkInfo].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockNetworkInfo extends _i1.Mock implements _i6.NetworkInfo {
+class MockNetworkInfo extends _i1.Mock implements _i7.NetworkInfo {
   MockNetworkInfo() {
     _i1.throwOnMissingStub(this);
   }
