@@ -1,6 +1,6 @@
 part of 'number_trivia_bloc.dart';
 
-/// State
+/// Bloc 产出给 UI 的状态
 sealed class NumberTriviaState extends Equatable {
   const NumberTriviaState();
 
@@ -8,14 +8,17 @@ sealed class NumberTriviaState extends Equatable {
   List<Object> get props => [];
 }
 
+/// 初始 / 空状态
 final class Empty extends NumberTriviaState {
   const Empty();
 }
 
+/// 加载中
 final class Loading extends NumberTriviaState {
   const Loading();
 }
 
+/// 加载成功，携带 NumberTrivia
 final class Loaded extends NumberTriviaState {
   final NumberTrivia trivia;
 
@@ -25,6 +28,7 @@ final class Loaded extends NumberTriviaState {
   List<Object> get props => [trivia];
 }
 
+/// 失败，携带错误文案
 final class Error extends NumberTriviaState {
   final String message;
 

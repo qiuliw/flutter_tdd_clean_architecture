@@ -5,12 +5,12 @@ import 'package:flutter_tdd_clean_architecture/features/number_trivia/domain/ent
 part 'number_trivia_event.dart';
 part 'number_trivia_state.dart';
 
+/// Presentation Logic：收 Event → 调 Use Case → 发 State（实现见 ch11）
 class NumberTriviaBloc extends Bloc<NumberTriviaEvent, NumberTriviaState> {
   NumberTriviaBloc() : super(const Empty()) {
-    // 事件模式
     // event -> handler
     on<NumberTriviaEvent>((event, emit) {
-      // TODO: implement event handler (ch11)
+      // TODO: ch11 实现
     });
   }
 }
