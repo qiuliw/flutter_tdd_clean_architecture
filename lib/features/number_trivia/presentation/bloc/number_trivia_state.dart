@@ -20,12 +20,12 @@ final class Loading extends NumberTriviaState {
 
 /// 加载成功，携带 NumberTrivia
 final class Loaded extends NumberTriviaState {
-  final NumberTrivia trivia;
+  final NumberTrivia numberTrivia;
 
-  const Loaded({required this.trivia});
+  const Loaded({required this.numberTrivia});
 
   @override
-  List<Object> get props => [trivia];
+  List<Object> get props => [numberTrivia];
 }
 
 /// 失败，携带错误文案
